@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Чистка кожаного дивана",
+        "description": "Восстановление дивана после длительного использования",
+        "image": "../uploads/images/cleaning-team.jpg"
+    },
+    {
+        "title": "Чистка офисных кресел",
+        "description": "Комплексная чистка 15 офисных кресел в бизнес-центре",
+        "image": "../uploads/images/cleaning-team.jpg"
+    },
+    {
+        "title": "Чистка матраса",
+        "description": "Удаление сложных пятен и антибактериальная обработка",
+        "image": "../uploads/images/cleaning-team.jpg"
+    }
+]

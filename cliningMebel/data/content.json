@@ -1,0 +1,22 @@
+{
+    "slogan_text": "Профессиональная химчистка мебели с гарантией качества. Вернем вашей мебели первоначальный вид!",
+    "slogan_image": "../uploads/images/cleaning-team.jpg",
+    "services_intro": "Мы предлагаем полный спектр услуг по чистке мебели:",
+    "services_list": [
+        "Химчистка диванов и кресел",
+        "Чистка офисных кресел",
+        "Удаление сложных пятен",
+        "Антибактериальная обработка",
+        "Чистка матрасов",
+        "Защитная пропитка"
+    ],
+    "services_image": "../uploads/images/cleaning-team.jpg",
+    "collaboration_text": "Вместе мы добьёмся больших результатов и станем ещё ценнее для своих клиентов!",
+    "contacts": [
+        "<strong>Москва, ул. Одесская, д. 2А</strong>",
+        "<a href=\"tel:+79859662603\">+7 (985) 966-26-03</a>",
+        "<a href=\"mailto:az@zionagency.ru\">az@zionagency.ru</a>",
+        "<a href=\"https://zionagency.ru\" target=\"_blank\">zionagency.ru</a>"
+    ],
+    "qr_code": "../uploads/images/qr-placeholder.png"
+}
